@@ -1,0 +1,22 @@
+{
+  "name": "ai-cybersecurity-dashboard",
+  "version": "1.0.0",
+  "description": "Dashboard for AI Cybersecurity Autonomous Agent System",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "axios": "^1.6.0",
+    "recharts": "^2.8.0",
+    "websocket": "^1.0.34"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.1.0",
+    "vite": "^4.4.5"
+  }
+}
